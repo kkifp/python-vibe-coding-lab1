@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+.idea/
+*.xlsx
+!sales_raw.xlsx
